@@ -20,7 +20,8 @@ jobs:
           unzip -oq Deutsch_Academy_Phase_2_Batch_1_Implementation_Starter_v0.1.1.zip -d extracted
           cp -R extracted/deutsch_academy_phase2_batch1/. .
           rm -rf extracted
-
+                rm -f .github/workflows/ci.yml
+                
       - name: Commit project files
         run: |
           git config user.name "github-actions[bot]"
