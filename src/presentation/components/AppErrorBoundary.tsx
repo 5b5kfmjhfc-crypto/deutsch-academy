@@ -20,10 +20,17 @@ export class AppErrorBoundary extends Component<Props, State> {
     if (this.state.hasError) {
       return (
         <main className="error-screen" role="alert">
-          <div className="brand-mark"><span>DA</span></div>
+          <div className="brand-mark">
+            <span>DA</span>
+          </div>
           <h1>Something went wrong</h1>
-          <p>The page could not be displayed. Your learning data has not been intentionally changed.</p>
-          <button className="primary-button" onClick={() => window.location.reload()}>Reload application</button>
+          <p>
+            The page could not be displayed. Your learning data has not been intentionally
+            changed.
+          </p>
+          <button className="primary-button" onClick={() => window.location.reload()}>
+            Reload application
+          </button>
         </main>
       )
     }

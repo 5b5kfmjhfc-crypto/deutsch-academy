@@ -8,6 +8,7 @@ application foundation, not a completed learning product.
 ## Current implementation status
 
 Implemented in this bootstrap:
+
 - React + TypeScript + Vite application entry.
 - Responsive five-item application navigation.
 - Corporate Blue visual foundation and centralized CSS design tokens.
@@ -18,6 +19,7 @@ Implemented in this bootstrap:
 - CI workflow candidate using GitHub Actions.
 
 Not implemented yet:
+
 - Full curriculum and A1–C2 learning content.
 - Learning engine, lesson completion, review scheduling or mastery calculations.
 - IndexedDB persistence, backup and restore.

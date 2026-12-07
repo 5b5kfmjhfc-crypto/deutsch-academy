@@ -1,4 +1,5 @@
 # Deutsch Academy — Phase 2 Batch 1
+
 ## Implementation Log v0.1.0
 
 **Specification:** Batch 1 v1.0 — approved  
@@ -23,22 +24,23 @@
 
 ## Validation performed in this environment
 
-| Check | Result |
-|---|---|
-| Node.js version | PASS — v22.16.0 |
-| npm version | PASS — v10.9.2 |
-| package.json parse | PASS |
-| JSON files parse | PASS |
-| ESLint config JavaScript syntax | PASS |
-| Vite/React build | NOT RUN — dependencies not installed |
-| TypeScript typecheck | NOT RUN — dependencies not installed |
-| ESLint execution | NOT RUN — dependencies not installed |
-| Vitest | NOT RUN — dependencies not installed |
-| Playwright E2E | NOT RUN — dependencies/browser not installed |
+| Check                           | Result                                       |
+| ------------------------------- | -------------------------------------------- |
+| Node.js version                 | PASS — v22.16.0                              |
+| npm version                     | PASS — v10.9.2                               |
+| package.json parse              | PASS                                         |
+| JSON files parse                | PASS                                         |
+| ESLint config JavaScript syntax | PASS                                         |
+| Vite/React build                | NOT RUN — dependencies not installed         |
+| TypeScript typecheck            | NOT RUN — dependencies not installed         |
+| ESLint execution                | NOT RUN — dependencies not installed         |
+| Vitest                          | NOT RUN — dependencies not installed         |
+| Playwright E2E                  | NOT RUN — dependencies/browser not installed |
 
 ## Explicit blocker
 
 The environment could not reach the npm registry. Therefore:
+
 - dependency installation could not be completed;
 - `package-lock.json` could not be generated honestly;
 - no build, unit test, lint, typecheck or browser test is claimed as passed.

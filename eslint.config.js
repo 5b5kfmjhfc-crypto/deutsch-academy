@@ -27,8 +27,14 @@ export default tseslint.config(
         {
           patterns: [
             {
-              group: ['../../data-access/**', '@/data-access/**', '../../infrastructure/**', '@/infrastructure/**'],
-              message: 'Presentation must use Application use cases/ports, not concrete adapters.',
+              group: [
+                '../../data-access/**',
+                '@/data-access/**',
+                '../../infrastructure/**',
+                '@/infrastructure/**',
+              ],
+              message:
+                'Presentation must use Application use cases/ports, not concrete adapters.',
             },
           ],
         },
@@ -43,7 +49,17 @@ export default tseslint.config(
         {
           patterns: [
             {
-              group: ['react', 'react-dom', 'vite', 'idb', 'dexie', '@/presentation/**', '@/application/**', '@/data-access/**', '@/infrastructure/**'],
+              group: [
+                'react',
+                'react-dom',
+                'vite',
+                'idb',
+                'dexie',
+                '@/presentation/**',
+                '@/application/**',
+                '@/data-access/**',
+                '@/infrastructure/**',
+              ],
               message: 'Domain must remain framework- and adapter-independent.',
             },
           ],
@@ -59,8 +75,16 @@ export default tseslint.config(
         {
           patterns: [
             {
-              group: ['react', 'react-dom', 'vite', '@/presentation/**', '@/data-access/**', '@/infrastructure/**'],
-              message: 'Application may depend on Domain and ports, not UI or concrete adapters.',
+              group: [
+                'react',
+                'react-dom',
+                'vite',
+                '@/presentation/**',
+                '@/data-access/**',
+                '@/infrastructure/**',
+              ],
+              message:
+                'Application may depend on Domain and ports, not UI or concrete adapters.',
             },
           ],
         },
