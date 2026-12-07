@@ -1,11 +1,29 @@
 @import 'tailwindcss';
 
+
 :root {
   font-family: var(--font-family-sans);
-  color: var(--color-slate-900);
-  background: var(--color-slate-50);
+  color: var(--color-text-primary);
+  background: var(--color-background);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
+}
+
+html {
+  color-scheme: light;
+  background: var(--color-background);
+}
+
+html[data-theme='dark'] {
+  color-scheme: dark;
+}
+
+body {
+  color: var(--color-text-primary);
+  background: var(--color-background);
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
 }
 * {
   box-sizing: border-box;
