@@ -1383,3 +1383,14 @@ h3,
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+/* Button loading spinner */
+.ui-button__spinner {
+  flex-shrink: 0;
+  animation: ui-button-spin 1s linear infinite;
+}
+
+@keyframes ui-button-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
