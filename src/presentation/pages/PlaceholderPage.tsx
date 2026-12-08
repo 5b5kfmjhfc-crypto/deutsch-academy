@@ -3,7 +3,7 @@ import { Construction } from 'lucide-react'
 export function PlaceholderPage({ title }: { title: string }) {
   return (
     <section className="placeholder-page">
-      <div className="placeholder-icon">
+      <div className="placeholder-icon" aria-hidden="true">
         <Construction size={24} />
       </div>
       <div className="section-kicker">FOUNDATION PREVIEW</div>
